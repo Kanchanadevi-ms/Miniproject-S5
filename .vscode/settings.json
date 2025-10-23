@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
     "liveServer.settings.port": 5502
+=======
+    "liveServer.settings.port": 5501
+>>>>>>> e89c265ebda9ca5fdb2303bba6f4a82a21f15cb0
 }
